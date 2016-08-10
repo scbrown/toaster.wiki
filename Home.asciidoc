@@ -1,0 +1,12 @@
+Toaster can be used to specify a set of dynamic URLs to call on a scheduled basis. This is meant to cache the models of small service dependencies in such a way that the dependency can be unavailable during normal usage. This is useful when you know ahead of time which dependency calls will be used and that they won't change. 
+
+
+
+Feature ideas:
+
+
+
+TODO:
+
+
+
