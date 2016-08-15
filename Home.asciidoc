@@ -3,10 +3,18 @@ Toaster can be used to specify a set of dynamic URLs to call on a scheduled basi
 
 
 Feature ideas:
-
-
-
-TODO:
+Build caching call by using variables pulled from get requests:
+a = get1
+[b,c...] = get2(a)
+results in :
+cachingCall(a,b)
+cachingCall(a,c)
+or:
+cachingCall(a)
+cachingCall(b)
+cachingCall(c)
+...
+or a combination of all of the above.
 
 
 
